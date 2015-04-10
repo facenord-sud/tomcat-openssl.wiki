@@ -6,7 +6,7 @@ In Tomcat, TSL/SSL encryption is implemented in three way:
 2. With Tomcat native (tc-native) through APR and OpenSSL
 3. With Tomcat native for netty (tc-native-netty) which is a fork of tc-native and integrated into netty
 
-In Tomcat three different types of "end point" for the HTTP 1.1 protocol exist:
+In Tomcat three different types of connector for the HTTP 1.1 protocol exist:
 
 1. APR endpoint (with tc-native)
 2. NIOEndpoint
