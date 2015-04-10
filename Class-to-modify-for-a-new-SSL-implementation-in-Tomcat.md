@@ -8,11 +8,11 @@ In Tomcat, TSL/SSL encryption is implemented in three way:
 
 In Tomcat three different types of connector for the HTTP 1.1 protocol exist:
 
-1. APR endpoint (with tc-native)
+1. APR connector (with tc-native)
 2. NIOEndpoint
 3. NIO2Endpoint
 
-Tomcat provides a standardized way for using a TSL/SSL implementation into an "end point". For that abstract classes and interface have been defined in the package `org.apache.tomcat.util.net`. For example, the JSSE implementation in Tomcat extends and implemented from these classes and interfaces, the figure below show the structure of the JSSE implementation.
+Tomcat provides a standardized way for using a TSL/SSL implementation into a connector. For that, abstract classes and interfaces have been defined in the package `org.apache.tomcat.util.net`. For example, the JSSE implementation in Tomcat extends and implemented from these classes and interfaces. In NIO2 the interaction with the JSSE implementation is hidden through generic methods for a TSL/SSL interaction.
 
 # The idea
 
