@@ -57,7 +57,7 @@ Here are the abstract methods of `SslCOntext`
 
 # Conclusion
 
-To summarize, to integrate OpenSSL directly into Tomcat we need to:
+To summarize, integrating OpenSSL directly into Tomcat requires to:
 
 * add two classes, `SslContext` and `JSSESslContext`
 * modify one line of code in three classes (`NIO2Endpoint`, `SSLUtil`, `JSSESocketFactory`)
